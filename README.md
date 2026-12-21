@@ -4,7 +4,7 @@ Application web de conjugaison pour les collégiens. Le premier quiz entraîne a
 
 ## Fonctionnalités
 
-- 100 phrases réparties en cinq thèmes ;
+- 200 phrases réparties en cinq thèmes ;
 - 10 questions tirées aléatoirement sans répétition à chaque partie ;
 - 4 propositions mélangées par question ;
 - correction immédiate avec une explication ;
@@ -31,14 +31,14 @@ Ouvrir ensuite [http://127.0.0.1:3000](http://127.0.0.1:3000). Le serveur de pr�
 npm test
 ```
 
-Les tests vérifient notamment les 100 phrases, l'unicité des propositions, la forme des réponses, le tirage de 10 questions et le mélange des choix.
+Les tests vérifient notamment les 200 phrases, l'unicité des propositions, la forme des réponses, le tirage de 10 questions et le mélange des choix.
 
 ## Structure
 
 ```text
 index.html             Écrans d'accueil, de quiz et de résultat
 styles.css             Mise en forme responsive
-data/questions.js      Banque de 100 phrases
+data/questions.js      Banque de 200 phrases
 js/quiz.js             Logique pure de tirage et de mélange
 js/app.js              État de la partie et rendu DOM
 server.js              Prévisualisation locale

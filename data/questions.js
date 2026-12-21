@@ -798,5 +798,805 @@ export const QUESTIONS = [
     prompt: "Elles ___ exactement quoi faire en cas de problème.",
     answer: "sauraient",
     distractors: ["sauront", "savent", "savoir"]
+  },
+  {
+    id: 101,
+    category: "Les pièges avec si",
+    verb: "arriver",
+    prompt: "Si nous partions plus tôt, nous ___ à l'heure.",
+    answer: "arriverions",
+    distractors: ["arriverons", "arrivons", "arriver"]
+  },
+  {
+    id: 102,
+    category: "Les pièges avec si",
+    verb: "pouvoir",
+    prompt: "Si tu finissais tes devoirs, tu ___ jouer dehors.",
+    answer: "pourrais",
+    distractors: ["pourras", "peux", "pouvoir"]
+  },
+  {
+    id: 103,
+    category: "Les pièges avec si",
+    verb: "lire",
+    prompt: "Si elle avait plus de livres, elle ___ davantage.",
+    answer: "lirait",
+    distractors: ["lira", "lit", "lire"]
+  },
+  {
+    id: 104,
+    category: "Les pièges avec si",
+    verb: "écrire",
+    prompt: "Si nous avions un stylo, nous ___ un message.",
+    answer: "écririons",
+    distractors: ["écrirons", "écrivons", "écrire"]
+  },
+  {
+    id: 105,
+    category: "Les pièges avec si",
+    verb: "ouvrir",
+    prompt: "Si tu avais la clé, tu ___ la porte.",
+    answer: "ouvrirais",
+    distractors: ["ouvriras", "ouvres", "ouvrir"]
+  },
+  {
+    id: 106,
+    category: "Les pièges avec si",
+    verb: "fermer",
+    prompt: "Si vous entendiez ce bruit, vous ___ les fenêtres.",
+    answer: "fermeriez",
+    distractors: ["fermerez", "fermez", "fermer"]
+  },
+  {
+    id: 107,
+    category: "Les pièges avec si",
+    verb: "attendre",
+    prompt: "Si le bus était en retard, nous ___ sous l'abri.",
+    answer: "attendrions",
+    distractors: ["attendrons", "attendons", "attendre"]
+  },
+  {
+    id: 108,
+    category: "Les pièges avec si",
+    verb: "répondre",
+    prompt: "Si je connaissais la question, je ___ immédiatement.",
+    answer: "répondrais",
+    distractors: ["répondrai", "réponds", "répondre"]
+  },
+  {
+    id: 109,
+    category: "Les pièges avec si",
+    verb: "commencer",
+    prompt: "Si la cloche sonnait, nous ___ la séance.",
+    answer: "commencerions",
+    distractors: ["commencerons", "commençons", "commencer"]
+  },
+  {
+    id: 110,
+    category: "Les pièges avec si",
+    verb: "partir",
+    prompt: "Si vous étiez prêts, vous ___ plus tôt.",
+    answer: "partiriez",
+    distractors: ["partirez", "partez", "partir"]
+  },
+  {
+    id: 111,
+    category: "Les pièges avec si",
+    verb: "croire",
+    prompt: "Si tu m'expliquais, je te ___.",
+    answer: "croirais",
+    distractors: ["croirai", "crois", "croire"]
+  },
+  {
+    id: 112,
+    category: "Les pièges avec si",
+    verb: "vivre",
+    prompt: "Si nous habitions à la campagne, nous ___ plus calmement.",
+    answer: "vivrions",
+    distractors: ["vivrons", "vivons", "vivre"]
+  },
+  {
+    id: 113,
+    category: "Les pièges avec si",
+    verb: "suivre",
+    prompt: "Si elle écoutait le guide, elle ___ le chemin.",
+    answer: "suivrait",
+    distractors: ["suivra", "suit", "suivre"]
+  },
+  {
+    id: 114,
+    category: "Les pièges avec si",
+    verb: "boire",
+    prompt: "S'il faisait chaud, nous ___ de l'eau fraîche.",
+    answer: "boirions",
+    distractors: ["boirons", "buvons", "boire"]
+  },
+  {
+    id: 115,
+    category: "Les pièges avec si",
+    verb: "dormir",
+    prompt: "Si la chambre était silencieuse, je ___ mieux.",
+    answer: "dormirais",
+    distractors: ["dormirai", "dors", "dormir"]
+  },
+  {
+    id: 116,
+    category: "Les pièges avec si",
+    verb: "marcher",
+    prompt: "Si nos chaussures étaient confortables, nous ___ plus longtemps.",
+    answer: "marcherions",
+    distractors: ["marcherons", "marchons", "marcher"]
+  },
+  {
+    id: 117,
+    category: "Les pièges avec si",
+    verb: "chanter",
+    prompt: "Si tu connaissais les paroles, tu ___ avec nous.",
+    answer: "chanterais",
+    distractors: ["chanteras", "chantes", "chanter"]
+  },
+  {
+    id: 118,
+    category: "Les pièges avec si",
+    verb: "danser",
+    prompt: "Si la musique était plus douce, elles ___ volontiers.",
+    answer: "danseraient",
+    distractors: ["danseront", "dansent", "danser"]
+  },
+  {
+    id: 119,
+    category: "Les pièges avec si",
+    verb: "regarder",
+    prompt: "Si nous étions sages, nous ___ le film jusqu'au bout.",
+    answer: "regarderions",
+    distractors: ["regarderons", "regardons", "regarder"]
+  },
+  {
+    id: 120,
+    category: "Les pièges avec si",
+    verb: "écouter",
+    prompt: "Si tu te concentrais, tu ___ mieux le professeur.",
+    answer: "écouterais",
+    distractors: ["écouteras", "écoutes", "écouter"]
+  },
+  {
+    id: 121,
+    category: "La vie quotidienne",
+    verb: "cuisiner",
+    prompt: "À ta place, je ___ un repas simple.",
+    answer: "cuisinerais",
+    distractors: ["cuisinerai", "cuisine", "cuisiner"]
+  },
+  {
+    id: 122,
+    category: "La vie quotidienne",
+    verb: "nettoyer",
+    prompt: "Nous ___ la cuisine après le dîner.",
+    answer: "nettoierions",
+    distractors: ["nettoierons", "nettoyons", "nettoyer"]
+  },
+  {
+    id: 123,
+    category: "La vie quotidienne",
+    verb: "ranger",
+    prompt: "Tu ___ ta chambre avant de sortir.",
+    answer: "rangerais",
+    distractors: ["rangeras", "ranges", "ranger"]
+  },
+  {
+    id: 124,
+    category: "La vie quotidienne",
+    verb: "faire",
+    prompt: "Ils ___ bien de prévenir leurs parents.",
+    answer: "feraient",
+    distractors: ["feront", "font", "faire"]
+  },
+  {
+    id: 125,
+    category: "La vie quotidienne",
+    verb: "pouvoir",
+    prompt: "Vous ___ m'aider à porter les courses ?",
+    answer: "pourriez",
+    distractors: ["pourrez", "pouvez", "pouvoir"]
+  },
+  {
+    id: 126,
+    category: "La vie quotidienne",
+    verb: "vouloir",
+    prompt: "Je ___ bien essayer ce nouveau restaurant.",
+    answer: "voudrais",
+    distractors: ["voudrai", "veux", "vouloir"]
+  },
+  {
+    id: 127,
+    category: "La vie quotidienne",
+    verb: "aller",
+    prompt: "Elle ___ bien faire une promenade après le repas.",
+    answer: "irait",
+    distractors: ["ira", "va", "aller"]
+  },
+  {
+    id: 128,
+    category: "La vie quotidienne",
+    verb: "venir",
+    prompt: "Nous ___ vous rendre visite dimanche.",
+    answer: "viendrions",
+    distractors: ["viendrons", "venons", "venir"]
+  },
+  {
+    id: 129,
+    category: "La vie quotidienne",
+    verb: "devoir",
+    prompt: "Tu ___ arroser les plantes pendant mon absence.",
+    answer: "devrais",
+    distractors: ["devras", "dois", "devoir"]
+  },
+  {
+    id: 130,
+    category: "La vie quotidienne",
+    verb: "savoir",
+    prompt: "Je ___ peut-être réparer ce vélo.",
+    answer: "saurais",
+    distractors: ["saurai", "sais", "savoir"]
+  },
+  {
+    id: 131,
+    category: "La vie quotidienne",
+    verb: "voir",
+    prompt: "Vous ___ bien cette exposition avec un guide.",
+    answer: "verriez",
+    distractors: ["verrez", "voyez", "voir"]
+  },
+  {
+    id: 132,
+    category: "La vie quotidienne",
+    verb: "être",
+    prompt: "Ils ___ ravis de vous accueillir chez eux.",
+    answer: "seraient",
+    distractors: ["seront", "sont", "être"]
+  },
+  {
+    id: 133,
+    category: "La vie quotidienne",
+    verb: "avoir",
+    prompt: "Nous ___ besoin de quelques minutes pour préparer le repas.",
+    answer: "aurions",
+    distractors: ["aurons", "avons", "avoir"]
+  },
+  {
+    id: 134,
+    category: "La vie quotidienne",
+    verb: "faire",
+    prompt: "Je ___ volontiers un gâteau pour le goûter.",
+    answer: "ferais",
+    distractors: ["ferai", "fais", "faire"]
+  },
+  {
+    id: 135,
+    category: "La vie quotidienne",
+    verb: "prendre",
+    prompt: "Elle ___ bien le métro pour éviter les embouteillages.",
+    answer: "prendrait",
+    distractors: ["prendra", "prend", "prendre"]
+  },
+  {
+    id: 136,
+    category: "La vie quotidienne",
+    verb: "attendre",
+    prompt: "Nous ___ le bus à l'arrêt derrière l'école.",
+    answer: "attendrions",
+    distractors: ["attendrons", "attendons", "attendre"]
+  },
+  {
+    id: 137,
+    category: "La vie quotidienne",
+    verb: "chercher",
+    prompt: "Tu ___ bien tes clés avant de fermer la porte.",
+    answer: "chercherais",
+    distractors: ["chercheras", "cherches", "chercher"]
+  },
+  {
+    id: 138,
+    category: "La vie quotidienne",
+    verb: "trouver",
+    prompt: "Ils ___ facilement une solution à ce problème.",
+    answer: "trouveraient",
+    distractors: ["trouveront", "trouvent", "trouver"]
+  },
+  {
+    id: 139,
+    category: "La vie quotidienne",
+    verb: "aider",
+    prompt: "J'___ mes grands-parents avec leurs courses.",
+    answer: "aiderais",
+    distractors: ["aiderai", "aide", "aider"]
+  },
+  {
+    id: 140,
+    category: "La vie quotidienne",
+    verb: "parler",
+    prompt: "Nous ___ plus calmement dans cette situation.",
+    answer: "parlerions",
+    distractors: ["parlerons", "parlons", "parler"]
+  },
+  {
+    id: 141,
+    category: "L'école et les devoirs",
+    verb: "apprendre",
+    prompt: "J'___ volontiers une nouvelle langue.",
+    answer: "apprendrais",
+    distractors: ["apprendrai", "apprends", "apprendre"]
+  },
+  {
+    id: 142,
+    category: "L'école et les devoirs",
+    verb: "réviser",
+    prompt: "Tu ___ mieux tes leçons en les relisant.",
+    answer: "réviserais",
+    distractors: ["réviseras", "révises", "réviser"]
+  },
+  {
+    id: 143,
+    category: "L'école et les devoirs",
+    verb: "comprendre",
+    prompt: "Nous ___ la leçon avec un schéma.",
+    answer: "comprendrions",
+    distractors: ["comprendrons", "comprenons", "comprendre"]
+  },
+  {
+    id: 144,
+    category: "L'école et les devoirs",
+    verb: "expliquer",
+    prompt: "Elle ___ le problème au tableau.",
+    answer: "expliquerait",
+    distractors: ["expliquera", "explique", "expliquer"]
+  },
+  {
+    id: 145,
+    category: "L'école et les devoirs",
+    verb: "lire",
+    prompt: "Vous ___ ce texte à voix haute.",
+    answer: "liriez",
+    distractors: ["lirez", "lisez", "lire"]
+  },
+  {
+    id: 146,
+    category: "L'école et les devoirs",
+    verb: "écrire",
+    prompt: "Ils ___ leurs réponses au crayon.",
+    answer: "écriraient",
+    distractors: ["écriront", "écrivent", "écrire"]
+  },
+  {
+    id: 147,
+    category: "L'école et les devoirs",
+    verb: "faire",
+    prompt: "Je ___ mes exercices avant le dîner.",
+    answer: "ferais",
+    distractors: ["ferai", "fais", "faire"]
+  },
+  {
+    id: 148,
+    category: "L'école et les devoirs",
+    verb: "pouvoir",
+    prompt: "Tu ___ utiliser la calculatrice pour cet exercice.",
+    answer: "pourrais",
+    distractors: ["pourras", "peux", "pouvoir"]
+  },
+  {
+    id: 149,
+    category: "L'école et les devoirs",
+    verb: "devoir",
+    prompt: "Nous ___ rendre le dossier lundi.",
+    answer: "devrions",
+    distractors: ["devrons", "devons", "devoir"]
+  },
+  {
+    id: 150,
+    category: "L'école et les devoirs",
+    verb: "savoir",
+    prompt: "Elles ___ résoudre cet exercice avec un indice.",
+    answer: "sauraient",
+    distractors: ["sauront", "savent", "savoir"]
+  },
+  {
+    id: 151,
+    category: "L'école et les devoirs",
+    verb: "venir",
+    prompt: "Je ___ à l'étude après les cours.",
+    answer: "viendrais",
+    distractors: ["viendrai", "viens", "venir"]
+  },
+  {
+    id: 152,
+    category: "L'école et les devoirs",
+    verb: "être",
+    prompt: "Vous ___ plus attentifs en dormant suffisamment.",
+    answer: "seriez",
+    distractors: ["serez", "êtes", "être"]
+  },
+  {
+    id: 153,
+    category: "L'école et les devoirs",
+    verb: "avoir",
+    prompt: "Ils ___ de meilleurs résultats en participant davantage.",
+    answer: "auraient",
+    distractors: ["auront", "ont", "avoir"]
+  },
+  {
+    id: 154,
+    category: "L'école et les devoirs",
+    verb: "finir",
+    prompt: "Tu ___ ton devoir avant la récréation.",
+    answer: "finirais",
+    distractors: ["finiras", "finis", "finir"]
+  },
+  {
+    id: 155,
+    category: "L'école et les devoirs",
+    verb: "commencer",
+    prompt: "Nous ___ la révision par les maths.",
+    answer: "commencerions",
+    distractors: ["commencerons", "commençons", "commencer"]
+  },
+  {
+    id: 156,
+    category: "L'école et les devoirs",
+    verb: "répéter",
+    prompt: "Elle ___ sa présentation devant sa famille.",
+    answer: "répéterait",
+    distractors: ["répétera", "répète", "répéter"]
+  },
+  {
+    id: 157,
+    category: "L'école et les devoirs",
+    verb: "corriger",
+    prompt: "Je ___ mes fautes avec une autre couleur.",
+    answer: "corrigerais",
+    distractors: ["corrigerai", "corrige", "corriger"]
+  },
+  {
+    id: 158,
+    category: "L'école et les devoirs",
+    verb: "apprendre",
+    prompt: "Vous ___ plus vite en travaillant ensemble.",
+    answer: "apprendriez",
+    distractors: ["apprendrez", "apprenez", "apprendre"]
+  },
+  {
+    id: 159,
+    category: "L'école et les devoirs",
+    verb: "réussir",
+    prompt: "Ils ___ leur contrôle avec un peu de méthode.",
+    answer: "réussiraient",
+    distractors: ["réussiront", "réussissent", "réussir"]
+  },
+  {
+    id: 160,
+    category: "L'école et les devoirs",
+    verb: "poser",
+    prompt: "Je ___ une question au professeur pour mieux comprendre.",
+    answer: "poserais",
+    distractors: ["poserai", "pose", "poser"]
+  },
+  {
+    id: 161,
+    category: "Les loisirs",
+    verb: "jouer",
+    prompt: "Nous ___ au football après l'école.",
+    answer: "jouerions",
+    distractors: ["jouerons", "jouons", "jouer"]
+  },
+  {
+    id: 162,
+    category: "Les loisirs",
+    verb: "nager",
+    prompt: "Tu ___ bien dans la piscine chauffée.",
+    answer: "nagerais",
+    distractors: ["nageras", "nages", "nager"]
+  },
+  {
+    id: 163,
+    category: "Les loisirs",
+    verb: "dessiner",
+    prompt: "Elle ___ ce paysage avec des couleurs vives.",
+    answer: "dessinerait",
+    distractors: ["dessinera", "dessine", "dessiner"]
+  },
+  {
+    id: 164,
+    category: "Les loisirs",
+    verb: "lire",
+    prompt: "Je ___ bien une bande dessinée avant de dormir.",
+    answer: "lirais",
+    distractors: ["lirai", "lis", "lire"]
+  },
+  {
+    id: 165,
+    category: "Les loisirs",
+    verb: "écouter",
+    prompt: "Ils ___ de la musique pendant le trajet.",
+    answer: "écouteraient",
+    distractors: ["écouteront", "écoutent", "écouter"]
+  },
+  {
+    id: 166,
+    category: "Les loisirs",
+    verb: "faire",
+    prompt: "Vous ___ bien une randonnée en montagne.",
+    answer: "feriez",
+    distractors: ["ferez", "faites", "faire"]
+  },
+  {
+    id: 167,
+    category: "Les loisirs",
+    verb: "voir",
+    prompt: "Nous ___ bien ce match au stade.",
+    answer: "verrions",
+    distractors: ["verrons", "voyons", "voir"]
+  },
+  {
+    id: 168,
+    category: "Les loisirs",
+    verb: "pouvoir",
+    prompt: "Je ___ venir à ton anniversaire samedi.",
+    answer: "pourrais",
+    distractors: ["pourrai", "peux", "pouvoir"]
+  },
+  {
+    id: 169,
+    category: "Les loisirs",
+    verb: "vouloir",
+    prompt: "Tu ___ apprendre à faire du skate ?",
+    answer: "voudrais",
+    distractors: ["voudras", "veux", "vouloir"]
+  },
+  {
+    id: 170,
+    category: "Les loisirs",
+    verb: "aimer",
+    prompt: "Elles ___ participer à l'atelier théâtre.",
+    answer: "aimeraient",
+    distractors: ["aimeront", "aiment", "aimer"]
+  },
+  {
+    id: 171,
+    category: "Les loisirs",
+    verb: "aller",
+    prompt: "J'___ bien au parc avec mes amis.",
+    answer: "irais",
+    distractors: ["irai", "vais", "aller"]
+  },
+  {
+    id: 172,
+    category: "Les loisirs",
+    verb: "faire",
+    prompt: "Il ___ beau pour pique-niquer demain.",
+    answer: "ferait",
+    distractors: ["fera", "fait", "faire"]
+  },
+  {
+    id: 173,
+    category: "Les loisirs",
+    verb: "prendre",
+    prompt: "Nous ___ bien des photos pendant le spectacle.",
+    answer: "prendrions",
+    distractors: ["prendrons", "prenons", "prendre"]
+  },
+  {
+    id: 174,
+    category: "Les loisirs",
+    verb: "chanter",
+    prompt: "Vous ___ sous la douche le matin ?",
+    answer: "chanteriez",
+    distractors: ["chanterez", "chantez", "chanter"]
+  },
+  {
+    id: 175,
+    category: "Les loisirs",
+    verb: "danser",
+    prompt: "Ils ___ volontiers à cette fête.",
+    answer: "danseraient",
+    distractors: ["danseront", "dansent", "danser"]
+  },
+  {
+    id: 176,
+    category: "Les loisirs",
+    verb: "jouer",
+    prompt: "Elle ___ bien aux échecs avec un peu d'entraînement.",
+    answer: "jouerait",
+    distractors: ["jouera", "joue", "jouer"]
+  },
+  {
+    id: 177,
+    category: "Les loisirs",
+    verb: "regarder",
+    prompt: "Je ___ volontiers un documentaire sur les animaux.",
+    answer: "regarderais",
+    distractors: ["regarderai", "regarde", "regarder"]
+  },
+  {
+    id: 178,
+    category: "Les loisirs",
+    verb: "faire",
+    prompt: "Tu ___ bien du vélo avec ton frère.",
+    answer: "ferais",
+    distractors: ["feras", "fais", "faire"]
+  },
+  {
+    id: 179,
+    category: "Les loisirs",
+    verb: "pouvoir",
+    prompt: "Nous ___ emprunter ces jeux à la bibliothèque.",
+    answer: "pourrions",
+    distractors: ["pourrons", "pouvons", "pouvoir"]
+  },
+  {
+    id: 180,
+    category: "Les loisirs",
+    verb: "être",
+    prompt: "Vous ___ les premiers arrivés au tournoi.",
+    answer: "seriez",
+    distractors: ["serez", "êtes", "être"]
+  },
+  {
+    id: 181,
+    category: "Les verbes irréguliers",
+    verb: "recevoir",
+    prompt: "Je ___ volontiers ce cadeau de ma grand-mère.",
+    answer: "recevrais",
+    distractors: ["recevrai", "reçois", "recevoir"]
+  },
+  {
+    id: 182,
+    category: "Les verbes irréguliers",
+    verb: "envoyer",
+    prompt: "Nous ___ une carte postale à notre correspondante.",
+    answer: "enverrions",
+    distractors: ["enverrons", "envoyons", "envoyer"]
+  },
+  {
+    id: 183,
+    category: "Les verbes irréguliers",
+    verb: "courir",
+    prompt: "Tu ___ plus vite si tu t'entraînais régulièrement.",
+    answer: "courrais",
+    distractors: ["courras", "cours", "courir"]
+  },
+  {
+    id: 184,
+    category: "Les verbes irréguliers",
+    verb: "tenir",
+    prompt: "Vous ___ vos engagements si vous donniez votre parole.",
+    answer: "tiendriez",
+    distractors: ["tiendrez", "tenez", "tenir"]
+  },
+  {
+    id: 185,
+    category: "Les verbes irréguliers",
+    verb: "voir",
+    prompt: "Elles ___ bien ce spectacle depuis le balcon.",
+    answer: "verraient",
+    distractors: ["verront", "voient", "voir"]
+  },
+  {
+    id: 186,
+    category: "Les verbes irréguliers",
+    verb: "pouvoir",
+    prompt: "Il ___ pleuvoir pendant notre randonnée.",
+    answer: "pourrait",
+    distractors: ["pourra", "peut", "pouvoir"]
+  },
+  {
+    id: 187,
+    category: "Les verbes irréguliers",
+    verb: "vouloir",
+    prompt: "Je ___ bien devenir astronaute.",
+    answer: "voudrais",
+    distractors: ["voudrai", "veux", "vouloir"]
+  },
+  {
+    id: 188,
+    category: "Les verbes irréguliers",
+    verb: "savoir",
+    prompt: "Vous ___ cuisiner ce plat avec la recette.",
+    answer: "sauriez",
+    distractors: ["saurez", "savez", "savoir"]
+  },
+  {
+    id: 189,
+    category: "Les verbes irréguliers",
+    verb: "devoir",
+    prompt: "Elles ___ partir avant le lever du soleil.",
+    answer: "devraient",
+    distractors: ["devront", "doivent", "devoir"]
+  },
+  {
+    id: 190,
+    category: "Les verbes irréguliers",
+    verb: "venir",
+    prompt: "Tu ___ avec nous si tu étais libre.",
+    answer: "viendrais",
+    distractors: ["viendras", "viens", "venir"]
+  },
+  {
+    id: 191,
+    category: "Les verbes irréguliers",
+    verb: "valoir",
+    prompt: "Ce tableau ancien ___ peut-être beaucoup d'argent.",
+    answer: "vaudrait",
+    distractors: ["vaudra", "vaut", "valoir"]
+  },
+  {
+    id: 192,
+    category: "Les verbes irréguliers",
+    verb: "mourir",
+    prompt: "Ils ___ de rire devant cette vidéo absurde.",
+    answer: "mourraient",
+    distractors: ["mourront", "meurent", "mourir"]
+  },
+  {
+    id: 193,
+    category: "Les verbes irréguliers",
+    verb: "recevoir",
+    prompt: "Vous ___ les résultats par courrier électronique.",
+    answer: "recevriez",
+    distractors: ["recevrez", "recevez", "recevoir"]
+  },
+  {
+    id: 194,
+    category: "Les verbes irréguliers",
+    verb: "envoyer",
+    prompt: "Elles ___ leurs photos après la fête.",
+    answer: "enverraient",
+    distractors: ["enverront", "envoient", "envoyer"]
+  },
+  {
+    id: 195,
+    category: "Les verbes irréguliers",
+    verb: "courir",
+    prompt: "Nous ___ le marathon si nous nous entraînions davantage.",
+    answer: "courrions",
+    distractors: ["courrons", "courons", "courir"]
+  },
+  {
+    id: 196,
+    category: "Les verbes irréguliers",
+    verb: "tenir",
+    prompt: "Je ___ à te remercier pour ton aide.",
+    answer: "tiendrais",
+    distractors: ["tiendrai", "tiens", "tenir"]
+  },
+  {
+    id: 197,
+    category: "Les verbes irréguliers",
+    verb: "voir",
+    prompt: "Tu ___ la tour Eiffel depuis cette colline.",
+    answer: "verrais",
+    distractors: ["verras", "vois", "voir"]
+  },
+  {
+    id: 198,
+    category: "Les verbes irréguliers",
+    verb: "falloir",
+    prompt: "Il ___ moins de devoirs pour les élèves.",
+    answer: "faudrait",
+    distractors: ["faudra", "faut", "falloir"]
+  },
+  {
+    id: 199,
+    category: "Les verbes irréguliers",
+    verb: "avoir",
+    prompt: "J'___ plus de courage si tu m'encourageais.",
+    answer: "aurais",
+    distractors: ["aurai", "ai", "avoir"]
+  },
+  {
+    id: 200,
+    category: "Les verbes irréguliers",
+    verb: "être",
+    prompt: "Nous ___ heureux de te compter parmi nous.",
+    answer: "serions",
+    distractors: ["serons", "sommes", "être"]
   }
 ];
