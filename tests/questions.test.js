@@ -16,14 +16,49 @@ test("les phrases sont toutes différentes", () => {
   assert.equal(new Set(prompts).size, 200);
 });
 
-test("chaque phrase a quatre propositions uniques et une réponse au conditionnel présent", () => {
+test("chaque phrase a quatre propositions uniques et un temps explicite", () => {
+  const conditionalEnding = /(ais|ait|ions|iez|aient)$/;
+  const futureEnding = /(ai|as|a|ons|ez|ont)$/;
+
   for (const question of QUESTIONS) {
     assert.equal(typeof question.category, "string", `Catégorie manquante pour la question ${question.id}`);
     assert.equal(typeof question.verb, "string", `Verbe manquant pour la question ${question.id}`);
+    assert.ok(["conditionnel présent", "imparfait"].includes(question.tense), `Temps invalide pour la question ${question.id}`);
     assert.equal(question.prompt.split("___").length - 1, 1, `Espace à compléter invalide pour la question ${question.id}`);
     assert.equal(question.distractors.length, 3, `Nombre de distracteurs invalide pour la question ${question.id}`);
     assert.equal(new Set([question.answer, ...question.distractors]).size, 4, `Propositions dupliquées pour la question ${question.id}`);
-    assert.match(question.answer, /(ais|ait|ions|iez|aient)$/, `Réponse incorrecte pour la question ${question.id}`);
+    assert.match(question.answer, conditionalEnding, `Réponse incorrecte pour la question ${question.id}`);
+    assert.ok(!question.distractors.includes(question.verb), `Infinitif trop évident pour la question ${question.id}`);
+
+    for (const form of [question.answer, ...question.distractors]) {
+      assert.doesNotMatch(form, /\s/, `Forme invalide pour la question ${question.id}`);
+    }
+
+    if (question.tense === "conditionnel présent") {
+      assert.match(question.distractors[0], futureEnding, `Futur manquant pour la question ${question.id}`);
+      assert.match(question.distractors[2], conditionalEnding, `Imparfait manquant pour la question ${question.id}`);
+    } else {
+      assert.match(question.distractors[0], conditionalEnding, `Conditionnel manquant pour la question ${question.id}`);
+      assert.match(question.distractors[1], futureEnding, `Futur manquant pour la question ${question.id}`);
+    }
+  }
+});
+
+test("la banque mélange 160 réponses au conditionnel et 40 à l'imparfait", () => {
+  const conditional = QUESTIONS.filter((question) => question.tense === "conditionnel présent");
+  const imperfect = QUESTIONS.filter((question) => question.tense === "imparfait");
+  assert.equal(conditional.length, 160);
+  assert.equal(imperfect.length, 40);
+});
+
+test("serais et saurais sont couverts comme réponses et comme pièges", () => {
+  for (const form of ["serais", "saurais"]) {
+    assert.ok(QUESTIONS.some((question) => question.answer === form && question.tense === "conditionnel présent"));
+    assert.ok(QUESTIONS.some((question) => question.tense === "imparfait" && question.distractors.includes(form)));
+  }
+
+  for (const form of ["étais", "savais"]) {
+    assert.ok(QUESTIONS.some((question) => question.answer === form && question.tense === "imparfait"));
   }
 });
 

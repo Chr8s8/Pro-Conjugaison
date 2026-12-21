@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Quiz de français niveau collège pour s'entraîner au conditionnel présent avec 200 phrases et des corrections expliquées.">
-    <title>Pro-Conjugaison | Le conditionnel présent</title>
+    <meta name="description" content="Quiz de français niveau collège pour s'entraîner au conditionnel présent et à l'imparfait avec 200 phrases et des corrections expliquées.">
+    <title>Pro-Conjugaison | Conditionnel et imparfait</title>
     <link rel="stylesheet" href="./styles.css">
     <script type="module" src="./js/app.js"></script>
   </head>
@@ -21,8 +21,8 @@
       <section id="start-screen" class="card start-card" aria-labelledby="start-title">
         <div class="start-content">
           <p class="eyebrow">Français · Conjugaison</p>
-          <h1 id="start-title">Le conditionnel présent, <span>sans piège !</span></h1>
-          <p class="lead">Complète 10 phrases, choisis la bonne forme du verbe et évite les erreurs les plus fréquentes.</p>
+          <h1 id="start-title">Conditionnel et imparfait, <span>sans piège !</span></h1>
+          <p class="lead">Complète 10 phrases et apprends à éviter les pièges du futur, du présent et du conditionnel.</p>
           <button id="start-button" class="primary-button" type="button">
             Commencer le quiz
             <span aria-hidden="true">→</span>
@@ -37,7 +37,7 @@
           <p class="example-label">Le réflexe à acquérir</p>
           <p class="example is-wrong"><span aria-hidden="true">×</span> Si j'aurais le temps, je viendrais.</p>
           <p class="example is-correct"><span aria-hidden="true">✓</span> Si j'avais le temps, je viendrais.</p>
-          <p class="example-note">Après « si », on évite le conditionnel. Ici, « viendrais » est bien au conditionnel présent.</p>
+          <p class="example-note">Après « si », on emploie l'imparfait (« avais ») et on évite le conditionnel dans cette proposition.</p>
         </aside>
       </section>
 
@@ -54,7 +54,7 @@
           <span id="verb-label" class="verb-label"></span>
         </div>
         <h2 id="question-title" class="question-title" tabindex="-1"></h2>
-        <p class="instruction">Choisis la forme au <strong>conditionnel présent</strong>.</p>
+        <p id="instruction" class="instruction">Choisis la forme au conditionnel présent.</p>
         <div id="choices" class="choices" role="group" aria-labelledby="question-title"></div>
         <div id="feedback" class="feedback" role="status" aria-live="polite" hidden>
           <div>

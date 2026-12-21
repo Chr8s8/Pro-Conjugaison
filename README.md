@@ -1,13 +1,14 @@
 # Pro-Conjugaison
 
-Application web de conjugaison pour les collégiens. Le premier quiz entraîne au conditionnel présent avec des situations du langage courant.
+Application web de conjugaison pour les collégiens. Le premier quiz entraîne au conditionnel présent et à l'imparfait dans les hypothèses avec « si ».
 
 ## Fonctionnalités
 
 - 200 phrases réparties en cinq thèmes ;
+- 160 réponses au conditionnel présent et 40 réponses à l'imparfait ;
 - 10 questions tirées aléatoirement sans répétition à chaque partie ;
-- 4 propositions mélangées par question ;
-- correction immédiate avec une explication ;
+- 4 propositions mélangées avec des pièges au futur, à l'imparfait ou au conditionnel selon la question ;
+- consigne et correction adaptées au temps demandé ;
 - score final et récapitulatif des réponses ;
 - interface responsive et accessible au clavier.
 
@@ -31,14 +32,14 @@ Ouvrir ensuite [http://127.0.0.1:3000](http://127.0.0.1:3000). Le serveur de pr�
 npm test
 ```
 
-Les tests vérifient notamment les 200 phrases, l'unicité des propositions, la forme des réponses, le tirage de 10 questions et le mélange des choix.
+Les tests vérifient notamment les 200 phrases, la répartition des temps, les alternatives, l'unicité des propositions, les élisions, le tirage de 10 questions et le mélange des choix.
 
 ## Structure
 
 ```text
 index.html             Écrans d'accueil, de quiz et de résultat
 styles.css             Mise en forme responsive
-data/questions.js      Banque de 200 phrases
+data/questions.js      Banque de 200 phrases avec le temps attendu
 js/quiz.js             Logique pure de tirage et de mélange
 js/app.js              État de la partie et rendu DOM
 server.js              Prévisualisation locale

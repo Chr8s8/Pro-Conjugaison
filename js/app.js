@@ -10,6 +10,12 @@ const CATEGORY_TIPS = {
   "Les verbes irréguliers": "Les verbes irréguliers gardent les terminaisons du conditionnel, mais leur radical change parfois."
 };
 
+const INSTRUCTIONS = {
+  "conditionnel présent": "Choisis le verbe au conditionnel présent. Attention au futur et à l'imparfait !",
+  "imparfait": "Après « si », choisis le verbe à l'imparfait. Évite le conditionnel et le futur !"
+};
+const IMPERFECT_TIP = "Après « si », on emploie l'imparfait pour une hypothèse et on évite le conditionnel dans cette proposition.";
+
 const startScreen = document.querySelector("#start-screen");
 const quizScreen = document.querySelector("#quiz-screen");
 const resultScreen = document.querySelector("#result-screen");
@@ -23,6 +29,7 @@ const progressBar = document.querySelector("#progress-bar");
 const scoreLabel = document.querySelector("#score-label");
 const categoryLabel = document.querySelector("#category-label");
 const verbLabel = document.querySelector("#verb-label");
+const instructionLabel = document.querySelector("#instruction");
 const questionTitle = document.querySelector("#question-title");
 const choicesElement = document.querySelector("#choices");
 const feedback = document.querySelector("#feedback");
@@ -77,6 +84,7 @@ function renderQuestion() {
   progressBar.style.width = `${((currentIndex + 1) / quiz.length) * 100}%`;
   categoryLabel.textContent = question.category;
   verbLabel.textContent = `Verbe : ${question.verb}`;
+  instructionLabel.textContent = INSTRUCTIONS[question.tense];
   renderPrompt(question.prompt);
   updateScore();
   feedback.hidden = true;
@@ -130,8 +138,9 @@ function selectAnswer(choice) {
     }
   }
 
+  const tip = question.tense === "imparfait" ? IMPERFECT_TIP : CATEGORY_TIPS[question.category];
   feedbackTitle.textContent = isCorrect ? "Bonne réponse !" : "Ce n'est pas la bonne forme.";
-  feedbackText.textContent = `La forme correcte est « ${question.answer} ». ${CATEGORY_TIPS[question.category]}`;
+  feedbackText.textContent = `La forme correcte est « ${question.answer} » (${question.tense}). ${tip}`;
   feedback.className = `feedback ${isCorrect ? "is-correct" : "is-wrong"}`;
   feedback.hidden = false;
   document.body.classList.add("quiz-answered");
@@ -141,7 +150,7 @@ function selectAnswer(choice) {
 
 function getResultMessage() {
   if (score === quiz.length) {
-    return "Excellent ! Tu maîtrises le conditionnel présent et ses pièges.";
+    return "Excellent ! Tu maîtrises le conditionnel présent, l'imparfait et leurs pièges.";
   }
 
   if (score >= 8) {
