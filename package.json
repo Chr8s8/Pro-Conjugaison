@@ -2,5 +2,10 @@
   "name": "pro-conjugaison",
   "version": "1.0.0",
   "private": true,
-  "description": "Application de conjugaison niveau collège"
+  "type": "module",
+  "description": "Application de conjugaison niveau collège",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  }
 }
