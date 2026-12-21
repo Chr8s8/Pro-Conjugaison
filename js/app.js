@@ -80,6 +80,7 @@ function renderQuestion() {
   renderPrompt(question.prompt);
   updateScore();
   feedback.hidden = true;
+  document.body.classList.remove("quiz-answered");
   choicesElement.replaceChildren();
 
   question.choices.forEach((choice, index) => {
@@ -133,6 +134,7 @@ function selectAnswer(choice) {
   feedbackText.textContent = `La forme correcte est « ${question.answer} ». ${CATEGORY_TIPS[question.category]}`;
   feedback.className = `feedback ${isCorrect ? "is-correct" : "is-wrong"}`;
   feedback.hidden = false;
+  document.body.classList.add("quiz-answered");
   nextButton.textContent = currentIndex === quiz.length - 1 ? "Voir mon score" : "Question suivante";
   feedbackTitle.focus({ preventScroll: true });
 }
@@ -179,6 +181,7 @@ function renderRecap() {
 }
 
 function showResults() {
+  document.body.classList.remove("quiz-answered");
   showScreen(resultScreen);
   scoreValue.textContent = `${score}/${quiz.length}`;
   scoreRing.style.setProperty("--score-deg", `${(score / quiz.length) * 360}deg`);

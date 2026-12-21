@@ -573,7 +573,7 @@ h1 span {
   }
 
   .site-header {
-    padding: 18px 0;
+    padding: 14px 0;
   }
 
   .brand {
@@ -589,9 +589,12 @@ h1 span {
   }
 
   .start-card,
-  .quiz-card,
   .result-card {
     padding: 26px 20px;
+  }
+
+  .quiz-card {
+    padding: 20px 16px 24px;
   }
 
   h1 {
@@ -602,8 +605,30 @@ h1 span {
     gap: 12px 18px;
   }
 
+  .progress-track {
+    margin-bottom: 20px;
+  }
+
+  .question-meta {
+    margin-bottom: 14px;
+  }
+
+  .question-title {
+    font-size: 1.35rem;
+  }
+
+  .instruction {
+    margin: 8px 0 16px;
+  }
+
   .choices {
     grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .choice-button {
+    min-height: 54px;
+    padding: 10px 12px;
   }
 
   .question-meta,
@@ -612,8 +637,26 @@ h1 span {
     flex-direction: column;
   }
 
+  .feedback {
+    margin-top: 18px;
+    padding: 16px;
+  }
+
+  .quiz-answered {
+    padding-bottom: 88px;
+    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+  }
+
   .feedback .primary-button {
-    width: 100%;
+    position: fixed;
+    z-index: 50;
+    right: 12px;
+    bottom: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    left: 12px;
+    width: auto;
+    min-height: 52px;
+    box-shadow: 0 8px 30px rgba(32, 36, 56, 0.28);
   }
 }
 
