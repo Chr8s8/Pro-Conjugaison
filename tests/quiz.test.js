@@ -47,7 +47,7 @@ test("un grand nombre de parties finit par parcourir toute la banque", () => {
   const random = createSeededRandom(123);
   const seen = new Set();
 
-  for (let index = 0; index < 200; index += 1) {
+  for (let index = 0; index < 500; index += 1) {
     const quiz = createQuiz(QUESTIONS, { random });
     assert.equal(quiz.length, 10);
     for (const question of quiz) {
@@ -55,13 +55,13 @@ test("un grand nombre de parties finit par parcourir toute la banque", () => {
     }
   }
 
-  assert.equal(seen.size, 100);
+  assert.equal(seen.size, 200);
 });
 
 test("createQuiz refuse les paramètres invalides", () => {
   assert.throws(() => createQuiz(null), TypeError);
   assert.throws(() => createQuiz(QUESTIONS, { count: 0 }), RangeError);
   assert.throws(() => createQuiz(QUESTIONS, { count: 1.5 }), RangeError);
-  assert.throws(() => createQuiz(QUESTIONS, { count: 101 }), RangeError);
+  assert.throws(() => createQuiz(QUESTIONS, { count: 201 }), RangeError);
   assert.throws(() => createQuiz([{ id: 1 }], { count: 1 }), TypeError);
 });
