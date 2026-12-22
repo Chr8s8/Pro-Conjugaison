@@ -1798,5 +1798,905 @@ export const QUESTIONS = [
     answer: "serions",
     tense: "conditionnel présent",
     distractors: ["serons", "sommes", "étions"]
+  },
+  {
+    id: 201,
+    category: "Les pièges avec si",
+    verb: "avoir",
+    prompt: "Si j'___ plus de temps, j'apprendrais une langue.",
+    answer: "avais",
+    tense: "imparfait",
+    distractors: ["aurais", "aurai", "ai"]
+  },
+  {
+    id: 202,
+    category: "Les pièges avec si",
+    verb: "être",
+    prompt: "Si tu ___ à ma place, tu choisirais le même métier.",
+    answer: "étais",
+    tense: "imparfait",
+    distractors: ["serais", "seras", "es"]
+  },
+  {
+    id: 203,
+    category: "Les pièges avec si",
+    verb: "avoir",
+    prompt: "Si nous ___ un jardin, nous y passerions nos weekends.",
+    answer: "avions",
+    tense: "imparfait",
+    distractors: ["aurions", "aurons", "avons"]
+  },
+  {
+    id: 204,
+    category: "Les pièges avec si",
+    verb: "être",
+    prompt: "Si elle ___ plus patiente, elle expliquerait mieux.",
+    answer: "était",
+    tense: "imparfait",
+    distractors: ["serait", "sera", "est"]
+  },
+  {
+    id: 205,
+    category: "Les pièges avec si",
+    verb: "écouter",
+    prompt: "Si vous ___ mes conseils, vous éviteriez bien des erreurs.",
+    answer: "écoutiez",
+    tense: "imparfait",
+    distractors: ["écouteriez", "écouterez", "écoutez"]
+  },
+  {
+    id: 206,
+    category: "Les pièges avec si",
+    verb: "partir",
+    prompt: "S'ils ___ plus tôt, ils ne perdraient pas le bus.",
+    answer: "partaient",
+    tense: "imparfait",
+    distractors: ["partiraient", "partiront", "partent"]
+  },
+  {
+    id: 207,
+    category: "Les pièges avec si",
+    verb: "exercer",
+    prompt: "Si j'___ ce métier, je serais peut-être plus heureux.",
+    answer: "exerçais",
+    tense: "imparfait",
+    distractors: ["exercerais", "exercerai", "exerce"]
+  },
+  {
+    id: 208,
+    category: "Les pièges avec si",
+    verb: "conduire",
+    prompt: "Si tu ___ davantage, tu réussirais ton permis.",
+    answer: "conduisais",
+    tense: "imparfait",
+    distractors: ["conduirais", "conduiras", "conduis"]
+  },
+  {
+    id: 209,
+    category: "Les pièges avec si",
+    verb: "voir",
+    prompt: "Si nous ___ ce film, nous en parlerions toute la soirée.",
+    answer: "voyions",
+    tense: "imparfait",
+    distractors: ["verrions", "verrons", "voyons"]
+  },
+  {
+    id: 210,
+    category: "Les pièges avec si",
+    verb: "voyager",
+    prompt: "Si vous ___ à l'étranger, vous découvririez une autre culture.",
+    answer: "voyagiez",
+    tense: "imparfait",
+    distractors: ["voyageriez", "voyagerez", "voyagez"]
+  },
+  {
+    id: 211,
+    category: "Les pièges avec si",
+    verb: "avoir",
+    prompt: "Si elles ___ plus de temps, elles liraient davantage.",
+    answer: "avaient",
+    tense: "imparfait",
+    distractors: ["auraient", "auront", "ont"]
+  },
+  {
+    id: 212,
+    category: "Les pièges avec si",
+    verb: "habiter",
+    prompt: "Si j'___ près de la plage, j'irais nager chaque matin.",
+    answer: "habitais",
+    tense: "imparfait",
+    distractors: ["habiterais", "habiterai", "habite"]
+  },
+  {
+    id: 213,
+    category: "Les pièges avec si",
+    verb: "avoir",
+    prompt: "Si tu ___ plus de courage, tu oserais lui parler.",
+    answer: "avais",
+    tense: "imparfait",
+    distractors: ["aurais", "auras", "as"]
+  },
+  {
+    id: 214,
+    category: "Les pièges avec si",
+    verb: "savoir",
+    prompt: "Si nous ___ les réponses, nous vous aiderions.",
+    answer: "savions",
+    tense: "imparfait",
+    distractors: ["saurions", "saurons", "savons"]
+  },
+  {
+    id: 215,
+    category: "Les pièges avec si",
+    verb: "être",
+    prompt: "Si vous ___ plus sportifs, vous vous sentiriez mieux.",
+    answer: "étiez",
+    tense: "imparfait",
+    distractors: ["seriez", "serez", "êtes"]
+  },
+  {
+    id: 216,
+    category: "Les pièges avec si",
+    verb: "entendre",
+    prompt: "S'ils ___ ce bruit, ils fermeraient la porte.",
+    answer: "entendaient",
+    tense: "imparfait",
+    distractors: ["entendraient", "entendront", "entendent"]
+  },
+  {
+    id: 217,
+    category: "Les pièges avec si",
+    verb: "lever",
+    prompt: "Si je me ___ plus tôt, je préparerais un meilleur petit-déjeuner.",
+    answer: "levais",
+    tense: "imparfait",
+    distractors: ["leverais", "leverai", "lève"]
+  },
+  {
+    id: 218,
+    category: "Les pièges avec si",
+    verb: "donner",
+    prompt: "Si tu me ___ un indice, je trouverais la solution.",
+    answer: "donnais",
+    tense: "imparfait",
+    distractors: ["donnerais", "donneras", "donnes"]
+  },
+  {
+    id: 219,
+    category: "Les pièges avec si",
+    verb: "réviser",
+    prompt: "Si nous ___ ce chapitre, nous poserions des questions.",
+    answer: "révisions",
+    tense: "imparfait",
+    distractors: ["réviserions", "réviserons", "révisons"]
+  },
+  {
+    id: 220,
+    category: "Les pièges avec si",
+    verb: "connaître",
+    prompt: "Si vous ___ cette règle, vous feriez moins de fautes.",
+    answer: "connaissiez",
+    tense: "imparfait",
+    distractors: ["connaîtriez", "connaîtrez", "connaissez"]
+  },
+  {
+    id: 221,
+    category: "La vie quotidienne",
+    verb: "avoir",
+    prompt: "Si j'___ plus de place, je rangerais mieux mes affaires.",
+    answer: "avais",
+    tense: "imparfait",
+    distractors: ["aurais", "aurai", "ai"]
+  },
+  {
+    id: 222,
+    category: "La vie quotidienne",
+    verb: "cuisiner",
+    prompt: "Si tu ___ ce plat, tu inviterais tes amis à dîner.",
+    answer: "cuisinais",
+    tense: "imparfait",
+    distractors: ["cuisinerais", "cuisineras", "cuisines"]
+  },
+  {
+    id: 223,
+    category: "La vie quotidienne",
+    verb: "nettoyer",
+    prompt: "Si nous ___ la maison, nous inviterions nos voisins.",
+    answer: "nettoyions",
+    tense: "imparfait",
+    distractors: ["nettoierions", "nettoierons", "nettoyons"]
+  },
+  {
+    id: 224,
+    category: "La vie quotidienne",
+    verb: "trouver",
+    prompt: "Si elle ___ ses clés, elle entrerait dans la maison.",
+    answer: "trouvait",
+    tense: "imparfait",
+    distractors: ["trouverait", "trouvera", "trouve"]
+  },
+  {
+    id: 225,
+    category: "La vie quotidienne",
+    verb: "partager",
+    prompt: "Si vous ___ ce repas, vous vous sentiriez mieux.",
+    answer: "partagiez",
+    tense: "imparfait",
+    distractors: ["partageriez", "partagerez", "partagez"]
+  },
+  {
+    id: 226,
+    category: "La vie quotidienne",
+    verb: "avoir",
+    prompt: "S'ils ___ plus de temps, ils nous rendraient visite.",
+    answer: "avaient",
+    tense: "imparfait",
+    distractors: ["auraient", "auront", "ont"]
+  },
+  {
+    id: 227,
+    category: "La vie quotidienne",
+    verb: "réparer",
+    prompt: "Si je ___ ce vélo, je pourrais aller au collège plus vite.",
+    answer: "réparais",
+    tense: "imparfait",
+    distractors: ["réparerais", "réparerai", "répare"]
+  },
+  {
+    id: 228,
+    category: "La vie quotidienne",
+    verb: "conduire",
+    prompt: "Si tu ___ moins vite, tu éviterais les accidents.",
+    answer: "conduisais",
+    tense: "imparfait",
+    distractors: ["conduirais", "conduiras", "conduis"]
+  },
+  {
+    id: 229,
+    category: "La vie quotidienne",
+    verb: "prendre",
+    prompt: "Si nous ___ ce raccourci, nous arriverions plus tôt.",
+    answer: "prenions",
+    tense: "imparfait",
+    distractors: ["prendrions", "prendrons", "prenons"]
+  },
+  {
+    id: 230,
+    category: "La vie quotidienne",
+    verb: "avoir",
+    prompt: "Si vous ___ plus de place, vous rangeriez vos affaires plus facilement.",
+    answer: "aviez",
+    tense: "imparfait",
+    distractors: ["auriez", "aurez", "avez"]
+  },
+  {
+    id: 231,
+    category: "La vie quotidienne",
+    verb: "connaître",
+    prompt: "Si elles ___ ce quartier, elles s'y sentiraient bien.",
+    answer: "connaissaient",
+    tense: "imparfait",
+    distractors: ["connaîtraient", "connaîtront", "connaissent"]
+  },
+  {
+    id: 232,
+    category: "La vie quotidienne",
+    verb: "avoir",
+    prompt: "Si j'___ ce livre, je te le prêterais.",
+    answer: "avais",
+    tense: "imparfait",
+    distractors: ["aurais", "aurai", "ai"]
+  },
+  {
+    id: 233,
+    category: "La vie quotidienne",
+    verb: "porter",
+    prompt: "Si tu ___ mes chaussures, tu serais plus à l'aise.",
+    answer: "portais",
+    tense: "imparfait",
+    distractors: ["porterais", "porteras", "portes"]
+  },
+  {
+    id: 234,
+    category: "La vie quotidienne",
+    verb: "partager",
+    prompt: "Si nous ___ ce repas ensemble, nous passerions une bonne soirée.",
+    answer: "partagions",
+    tense: "imparfait",
+    distractors: ["partagerions", "partagerons", "partageons"]
+  },
+  {
+    id: 235,
+    category: "La vie quotidienne",
+    verb: "utiliser",
+    prompt: "Si vous ___ ce produit, vous économiseriez de l'argent.",
+    answer: "utilisiez",
+    tense: "imparfait",
+    distractors: ["utiliseriez", "utiliserez", "utilisez"]
+  },
+  {
+    id: 236,
+    category: "La vie quotidienne",
+    verb: "avoir",
+    prompt: "S'ils ___ plus de place, ils adopteraient un chien.",
+    answer: "avaient",
+    tense: "imparfait",
+    distractors: ["auraient", "auront", "ont"]
+  },
+  {
+    id: 237,
+    category: "La vie quotidienne",
+    verb: "connaître",
+    prompt: "Si je ___ cette recette, je la cuisinerais ce soir.",
+    answer: "connaissais",
+    tense: "imparfait",
+    distractors: ["connaîtrais", "connaîtrai", "connais"]
+  },
+  {
+    id: 238,
+    category: "La vie quotidienne",
+    verb: "lever",
+    prompt: "Si tu te ___ plus tôt, tu pourrais prendre le bus scolaire.",
+    answer: "levais",
+    tense: "imparfait",
+    distractors: ["leverais", "leveras", "lèves"]
+  },
+  {
+    id: 239,
+    category: "La vie quotidienne",
+    verb: "connaître",
+    prompt: "Si nous ___ ce magasin, nous y achèterions nos affaires.",
+    answer: "connaissions",
+    tense: "imparfait",
+    distractors: ["connaîtrions", "connaîtrons", "connaissons"]
+  },
+  {
+    id: 240,
+    category: "La vie quotidienne",
+    verb: "connaître",
+    prompt: "Si vous ___ ce voisin, vous lui feriez confiance.",
+    answer: "connaissiez",
+    tense: "imparfait",
+    distractors: ["connaîtriez", "connaîtrez", "connaissez"]
+  },
+  {
+    id: 241,
+    category: "L'école et les devoirs",
+    verb: "réviser",
+    prompt: "Si je ___ mes leçons, je réussirais mon contrôle.",
+    answer: "révisais",
+    tense: "imparfait",
+    distractors: ["réviserais", "réviserai", "révise"]
+  },
+  {
+    id: 242,
+    category: "L'école et les devoirs",
+    verb: "être",
+    prompt: "Si tu ___ plus attentif, tu comprendrais la consigne.",
+    answer: "étais",
+    tense: "imparfait",
+    distractors: ["serais", "seras", "es"]
+  },
+  {
+    id: 243,
+    category: "L'école et les devoirs",
+    verb: "étudier",
+    prompt: "Si nous ___ ce problème ensemble, nous trouverions la solution.",
+    answer: "étudiions",
+    tense: "imparfait",
+    distractors: ["étudierions", "étudierons", "étudions"]
+  },
+  {
+    id: 244,
+    category: "L'école et les devoirs",
+    verb: "comprendre",
+    prompt: "Si elle ___ la leçon, elle poserait moins de questions.",
+    answer: "comprenait",
+    tense: "imparfait",
+    distractors: ["comprendrait", "comprendra", "comprend"]
+  },
+  {
+    id: 245,
+    category: "L'école et les devoirs",
+    verb: "ranger",
+    prompt: "Si vous ___ vos cahiers, vous seriez plus organisée.",
+    answer: "rangiez",
+    tense: "imparfait",
+    distractors: ["rangeriez", "rangerez", "rangez"]
+  },
+  {
+    id: 246,
+    category: "L'école et les devoirs",
+    verb: "participer",
+    prompt: "S'ils ___ davantage, ils réussiraient leurs exposés.",
+    answer: "participaient",
+    tense: "imparfait",
+    distractors: ["participeraient", "participeront", "participent"]
+  },
+  {
+    id: 247,
+    category: "L'école et les devoirs",
+    verb: "savoir",
+    prompt: "Si je ___ la réponse, je lèverais la main.",
+    answer: "savais",
+    tense: "imparfait",
+    distractors: ["saurais", "saurai", "sais"]
+  },
+  {
+    id: 248,
+    category: "L'école et les devoirs",
+    verb: "finir",
+    prompt: "Si tu ___ tes devoirs, tu pourrais jouer au ballon.",
+    answer: "finissais",
+    tense: "imparfait",
+    distractors: ["finirais", "finiras", "finis"]
+  },
+  {
+    id: 249,
+    category: "L'école et les devoirs",
+    verb: "lire",
+    prompt: "Si nous ___ ce texte, nous le résumerions facilement.",
+    answer: "lisions",
+    tense: "imparfait",
+    distractors: ["lirions", "lirons", "lisons"]
+  },
+  {
+    id: 250,
+    category: "L'école et les devoirs",
+    verb: "appliquer",
+    prompt: "Si vous ___ la règle, vous feriez moins d'erreurs.",
+    answer: "appliquiez",
+    tense: "imparfait",
+    distractors: ["appliqueriez", "appliquerez", "appliquez"]
+  },
+  {
+    id: 251,
+    category: "L'école et les devoirs",
+    verb: "avoir",
+    prompt: "Si elles ___ plus de temps, elles réviseraient leurs notes.",
+    answer: "avaient",
+    tense: "imparfait",
+    distractors: ["auraient", "auront", "ont"]
+  },
+  {
+    id: 252,
+    category: "L'école et les devoirs",
+    verb: "connaître",
+    prompt: "Si je ___ ce mot, je pourrais traduire la phrase.",
+    answer: "connaissais",
+    tense: "imparfait",
+    distractors: ["connaîtrais", "connaîtrai", "connais"]
+  },
+  {
+    id: 253,
+    category: "L'école et les devoirs",
+    verb: "avoir",
+    prompt: "Si tu ___ plus de méthode, tu réussirais tes devoirs.",
+    answer: "avais",
+    tense: "imparfait",
+    distractors: ["aurais", "auras", "as"]
+  },
+  {
+    id: 254,
+    category: "L'école et les devoirs",
+    verb: "écouter",
+    prompt: "Si nous ___ le professeur, nous poserions une question.",
+    answer: "écoutions",
+    tense: "imparfait",
+    distractors: ["écouterions", "écouterons", "écoutons"]
+  },
+  {
+    id: 255,
+    category: "L'école et les devoirs",
+    verb: "lire",
+    prompt: "Si vous ___ ce document, vous le comprendriez mieux.",
+    answer: "lisiez",
+    tense: "imparfait",
+    distractors: ["liriez", "lirez", "lisez"]
+  },
+  {
+    id: 256,
+    category: "L'école et les devoirs",
+    verb: "ranger",
+    prompt: "S'ils ___ leurs affaires, ils seraient prêts plus tôt.",
+    answer: "rangeaient",
+    tense: "imparfait",
+    distractors: ["rangeraient", "rangeront", "rangent"]
+  },
+  {
+    id: 257,
+    category: "L'école et les devoirs",
+    verb: "avoir",
+    prompt: "Si j'___ plus de vocabulaire, je parlerais mieux anglais.",
+    answer: "avais",
+    tense: "imparfait",
+    distractors: ["aurais", "aurai", "ai"]
+  },
+  {
+    id: 258,
+    category: "L'école et les devoirs",
+    verb: "maîtriser",
+    prompt: "Si tu ___ cette leçon, tu pourrais aider tes camarades.",
+    answer: "maîtrisais",
+    tense: "imparfait",
+    distractors: ["maîtriserais", "maîtriseras", "maîtrises"]
+  },
+  {
+    id: 259,
+    category: "L'école et les devoirs",
+    verb: "avoir",
+    prompt: "Si nous ___ plus de temps, nous finirions ce projet.",
+    answer: "avions",
+    tense: "imparfait",
+    distractors: ["aurions", "aurons", "avons"]
+  },
+  {
+    id: 260,
+    category: "L'école et les devoirs",
+    verb: "suivre",
+    prompt: "Si vous ___ les consignes, vous éviteriez ces erreurs.",
+    answer: "suiviez",
+    tense: "imparfait",
+    distractors: ["suivriez", "suivrez", "suivez"]
+  },
+  {
+    id: 261,
+    category: "Les loisirs",
+    verb: "avoir",
+    prompt: "Si j'___ plus de temps libre, je jouerais davantage aux jeux vidéo.",
+    answer: "avais",
+    tense: "imparfait",
+    distractors: ["aurais", "aurai", "ai"]
+  },
+  {
+    id: 262,
+    category: "Les loisirs",
+    verb: "jouer",
+    prompt: "Si tu ___ au football, tu marquerais des buts.",
+    answer: "jouais",
+    tense: "imparfait",
+    distractors: ["jouerais", "joueras", "joues"]
+  },
+  {
+    id: 263,
+    category: "Les loisirs",
+    verb: "être",
+    prompt: "Si nous ___ dans ce club, nous ferions de nouvelles rencontres.",
+    answer: "étions",
+    tense: "imparfait",
+    distractors: ["serions", "serons", "sommes"]
+  },
+  {
+    id: 264,
+    category: "Les loisirs",
+    verb: "jouer",
+    prompt: "Si elle ___ de la guitare, elle accompagnerait les chanteurs.",
+    answer: "jouait",
+    tense: "imparfait",
+    distractors: ["jouerait", "jouera", "joue"]
+  },
+  {
+    id: 265,
+    category: "Les loisirs",
+    verb: "savoir",
+    prompt: "Si vous ___ nager, vous iriez à la piscine.",
+    answer: "saviez",
+    tense: "imparfait",
+    distractors: ["sauriez", "saurez", "savez"]
+  },
+  {
+    id: 266,
+    category: "Les loisirs",
+    verb: "voir",
+    prompt: "S'ils ___ ce film, ils en parleraient demain.",
+    answer: "voyaient",
+    tense: "imparfait",
+    distractors: ["verraient", "verront", "voient"]
+  },
+  {
+    id: 267,
+    category: "Les loisirs",
+    verb: "connaître",
+    prompt: "Si je ___ ce jeu, je te le prêterais.",
+    answer: "connaissais",
+    tense: "imparfait",
+    distractors: ["connaîtrais", "connaîtrai", "connais"]
+  },
+  {
+    id: 268,
+    category: "Les loisirs",
+    verb: "dessiner",
+    prompt: "Si tu ___ plus souvent, tu dessinerais mieux.",
+    answer: "dessinais",
+    tense: "imparfait",
+    distractors: ["dessinerais", "dessineras", "dessines"]
+  },
+  {
+    id: 269,
+    category: "Les loisirs",
+    verb: "connaître",
+    prompt: "Si nous ___ ce sentier, nous ferions une belle randonnée.",
+    answer: "connaissions",
+    tense: "imparfait",
+    distractors: ["connaîtrions", "connaîtrons", "connaissons"]
+  },
+  {
+    id: 270,
+    category: "Les loisirs",
+    verb: "écouter",
+    prompt: "Si vous ___ de la musique, vous passeriez une bonne soirée.",
+    answer: "écoutiez",
+    tense: "imparfait",
+    distractors: ["écouteriez", "écouterez", "écoutez"]
+  },
+  {
+    id: 271,
+    category: "Les loisirs",
+    verb: "aimer",
+    prompt: "Si elles ___ ce sport, elles s'inscriraient au club.",
+    answer: "aimaient",
+    tense: "imparfait",
+    distractors: ["aimeraient", "aimeront", "aiment"]
+  },
+  {
+    id: 272,
+    category: "Les loisirs",
+    verb: "aimer",
+    prompt: "Si j'___ ce groupe, j'achèterais des places pour mes amis.",
+    answer: "aimais",
+    tense: "imparfait",
+    distractors: ["aimerais", "aimerai", "aime"]
+  },
+  {
+    id: 273,
+    category: "Les loisirs",
+    verb: "savoir",
+    prompt: "Si tu ___ dessiner, tu créerais de belles affiches.",
+    answer: "savais",
+    tense: "imparfait",
+    distractors: ["saurais", "sauras", "sais"]
+  },
+  {
+    id: 274,
+    category: "Les loisirs",
+    verb: "connaître",
+    prompt: "Si nous ___ ce jeu de société, nous y jouerions ce soir.",
+    answer: "connaissions",
+    tense: "imparfait",
+    distractors: ["connaîtrions", "connaîtrons", "connaissons"]
+  },
+  {
+    id: 275,
+    category: "Les loisirs",
+    verb: "connaître",
+    prompt: "Si vous ___ ce musée, vous aimeriez cette exposition.",
+    answer: "connaissiez",
+    tense: "imparfait",
+    distractors: ["connaîtriez", "connaîtrez", "connaissez"]
+  },
+  {
+    id: 276,
+    category: "Les loisirs",
+    verb: "avoir",
+    prompt: "S'ils ___ plus de temps, ils feraient de l'escalade.",
+    answer: "avaient",
+    tense: "imparfait",
+    distractors: ["auraient", "auront", "ont"]
+  },
+  {
+    id: 277,
+    category: "Les loisirs",
+    verb: "savoir",
+    prompt: "Si je ___ nager, j'irais à la piscine avec toi.",
+    answer: "savais",
+    tense: "imparfait",
+    distractors: ["saurais", "saurai", "sais"]
+  },
+  {
+    id: 278,
+    category: "Les loisirs",
+    verb: "lire",
+    prompt: "Si tu ___ ce livre, tu pourrais me le prêter.",
+    answer: "lisais",
+    tense: "imparfait",
+    distractors: ["lirais", "liras", "lis"]
+  },
+  {
+    id: 279,
+    category: "Les loisirs",
+    verb: "faire",
+    prompt: "Si nous ___ de la photographie, nous prendrions de meilleurs clichés.",
+    answer: "faisions",
+    tense: "imparfait",
+    distractors: ["ferions", "ferons", "faisons"]
+  },
+  {
+    id: 280,
+    category: "Les loisirs",
+    verb: "savoir",
+    prompt: "Si vous ___ danser, vous participeriez au spectacle.",
+    answer: "saviez",
+    tense: "imparfait",
+    distractors: ["sauriez", "saurez", "savez"]
+  },
+  {
+    id: 281,
+    category: "Les verbes irréguliers",
+    verb: "recevoir",
+    prompt: "Si je ___ ce colis, je vous préviendrais.",
+    answer: "recevais",
+    tense: "imparfait",
+    distractors: ["recevrais", "recevrai", "reçois"]
+  },
+  {
+    id: 282,
+    category: "Les verbes irréguliers",
+    verb: "recevoir",
+    prompt: "Si tu ___ ce message, tu comprendrais la situation.",
+    answer: "recevais",
+    tense: "imparfait",
+    distractors: ["recevrais", "recevras", "reçois"]
+  },
+  {
+    id: 283,
+    category: "Les verbes irréguliers",
+    verb: "recevoir",
+    prompt: "Si nous ___ cette lettre, nous vous répondrions.",
+    answer: "recevions",
+    tense: "imparfait",
+    distractors: ["recevrions", "recevrons", "recevons"]
+  },
+  {
+    id: 284,
+    category: "Les verbes irréguliers",
+    verb: "recevoir",
+    prompt: "Si vous ___ ce paquet, vous l'ouvririez immédiatement.",
+    answer: "receviez",
+    tense: "imparfait",
+    distractors: ["recevriez", "recevrez", "recevez"]
+  },
+  {
+    id: 285,
+    category: "Les verbes irréguliers",
+    verb: "recevoir",
+    prompt: "S'ils ___ cette nouvelle, ils nous appelleraient.",
+    answer: "recevaient",
+    tense: "imparfait",
+    distractors: ["recevraient", "recevront", "reçoivent"]
+  },
+  {
+    id: 286,
+    category: "Les verbes irréguliers",
+    verb: "recevoir",
+    prompt: "Si je ___ un cadeau, je le partagerais avec toi.",
+    answer: "recevais",
+    tense: "imparfait",
+    distractors: ["recevrais", "recevrai", "reçois"]
+  },
+  {
+    id: 287,
+    category: "Les verbes irréguliers",
+    verb: "courir",
+    prompt: "Si tu ___ plus vite, tu arriverais à l'heure.",
+    answer: "courais",
+    tense: "imparfait",
+    distractors: ["courrais", "courras", "cours"]
+  },
+  {
+    id: 288,
+    category: "Les verbes irréguliers",
+    verb: "courir",
+    prompt: "Si nous ___ dans le parc, nous nous sentirions mieux.",
+    answer: "courions",
+    tense: "imparfait",
+    distractors: ["courrions", "courrons", "courons"]
+  },
+  {
+    id: 289,
+    category: "Les verbes irréguliers",
+    verb: "courir",
+    prompt: "Si vous ___ jusqu'au portail, vous verriez la maison.",
+    answer: "couriez",
+    tense: "imparfait",
+    distractors: ["courriez", "courrez", "courez"]
+  },
+  {
+    id: 290,
+    category: "Les verbes irréguliers",
+    verb: "courir",
+    prompt: "S'ils ___ plus vite, ils gagneraient la course.",
+    answer: "couraient",
+    tense: "imparfait",
+    distractors: ["courraient", "courront", "courent"]
+  },
+  {
+    id: 291,
+    category: "Les verbes irréguliers",
+    verb: "tenir",
+    prompt: "Si je ___ ma promesse, tu me ferais confiance.",
+    answer: "tenais",
+    tense: "imparfait",
+    distractors: ["tiendrais", "tiendrai", "tiens"]
+  },
+  {
+    id: 292,
+    category: "Les verbes irréguliers",
+    verb: "tenir",
+    prompt: "Si tu ___ ta parole, tout le monde te respecterait.",
+    answer: "tenais",
+    tense: "imparfait",
+    distractors: ["tiendrais", "tiendras", "tiens"]
+  },
+  {
+    id: 293,
+    category: "Les verbes irréguliers",
+    verb: "tenir",
+    prompt: "Si nous ___ nos engagements, nos amis nous feraient confiance.",
+    answer: "tenions",
+    tense: "imparfait",
+    distractors: ["tiendrions", "tiendrons", "tenons"]
+  },
+  {
+    id: 294,
+    category: "Les verbes irréguliers",
+    verb: "tenir",
+    prompt: "Si vous ___ votre calme, vous résoudriez le problème.",
+    answer: "teniez",
+    tense: "imparfait",
+    distractors: ["tiendriez", "tiendrez", "tenez"]
+  },
+  {
+    id: 295,
+    category: "Les verbes irréguliers",
+    verb: "tenir",
+    prompt: "S'ils ___ leurs promesses, on leur ferait davantage confiance.",
+    answer: "tenaient",
+    tense: "imparfait",
+    distractors: ["tiendraient", "tiendront", "tiennent"]
+  },
+  {
+    id: 296,
+    category: "Les verbes irréguliers",
+    verb: "savoir",
+    prompt: "Si je ___ la réponse, je te la donnerais.",
+    answer: "savais",
+    tense: "imparfait",
+    distractors: ["saurais", "saurai", "sais"]
+  },
+  {
+    id: 297,
+    category: "Les verbes irréguliers",
+    verb: "savoir",
+    prompt: "Si tu ___ nager, tu pourrais venir avec nous.",
+    answer: "savais",
+    tense: "imparfait",
+    distractors: ["saurais", "sauras", "sais"]
+  },
+  {
+    id: 298,
+    category: "Les verbes irréguliers",
+    verb: "savoir",
+    prompt: "Si nous ___ la vérité, nous vous le dirions.",
+    answer: "savions",
+    tense: "imparfait",
+    distractors: ["saurions", "saurons", "savons"]
+  },
+  {
+    id: 299,
+    category: "Les verbes irréguliers",
+    verb: "connaître",
+    prompt: "Si vous ___ ce chemin, vous arriveriez plus vite.",
+    answer: "connaissiez",
+    tense: "imparfait",
+    distractors: ["connaîtriez", "connaîtrez", "connaissez"]
+  },
+  {
+    id: 300,
+    category: "Les verbes irréguliers",
+    verb: "savoir",
+    prompt: "S'ils ___ la solution, ils nous aideraient.",
+    answer: "savaient",
+    tense: "imparfait",
+    distractors: ["sauraient", "sauront", "savent"]
   }
 ];
