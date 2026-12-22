@@ -2,18 +2,18 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { QUESTIONS } from "../data/questions.js";
 
-test("la banque contient exactement 200 phrases", () => {
-  assert.equal(QUESTIONS.length, 200);
+test("la banque contient exactement 300 phrases", () => {
+  assert.equal(QUESTIONS.length, 300);
 });
 
 test("les identifiants sont uniques et continus", () => {
   const ids = QUESTIONS.map((question) => question.id);
-  assert.deepEqual(ids, Array.from({ length: 200 }, (_, index) => index + 1));
+  assert.deepEqual(ids, Array.from({ length: 300 }, (_, index) => index + 1));
 });
 
 test("les phrases sont toutes différentes", () => {
   const prompts = QUESTIONS.map((question) => question.prompt);
-  assert.equal(new Set(prompts).size, 200);
+  assert.equal(new Set(prompts).size, 300);
 });
 
 test("chaque phrase a quatre propositions uniques et un temps explicite", () => {
@@ -44,11 +44,24 @@ test("chaque phrase a quatre propositions uniques et un temps explicite", () => 
   }
 });
 
-test("la banque mélange 160 réponses au conditionnel et 40 à l'imparfait", () => {
+test("la banque mélange 160 réponses au conditionnel et 140 à l'imparfait", () => {
   const conditional = QUESTIONS.filter((question) => question.tense === "conditionnel présent");
   const imperfect = QUESTIONS.filter((question) => question.tense === "imparfait");
   assert.equal(conditional.length, 160);
-  assert.equal(imperfect.length, 40);
+  assert.equal(imperfect.length, 140);
+});
+
+test("chaque réponse à l'imparfait cible la proposition en si", () => {
+  const imperfect = QUESTIONS.filter((question) => question.tense === "imparfait");
+
+  for (const question of imperfect) {
+    const commaIndex = question.prompt.indexOf(",");
+    assert.match(question.prompt, /^(Si |S')/, `Proposition en si manquante pour la question ${question.id}`);
+    assert.ok(commaIndex > 0 && question.prompt.indexOf("___") < commaIndex, `Trou mal placé pour la question ${question.id}`);
+    const mainClause = question.prompt.slice(commaIndex + 1);
+    assert.doesNotMatch(mainClause, /___/, `Second trou pour la question ${question.id}`);
+    assert.match(mainClause, /(ais|ait|ions|iez|aient)\b/u, `Conditionnel manquant dans la principale pour la question ${question.id}`);
+  }
 });
 
 test("serais et saurais sont couverts comme réponses et comme pièges", () => {
@@ -73,17 +86,17 @@ test("les élisions sont correctes dans les phrases complétées", () => {
   }
 });
 
-test("les cinq thèmes contiennent chacun 40 phrases", () => {
+test("les cinq thèmes contiennent chacun 60 phrases", () => {
   const counts = QUESTIONS.reduce((accumulator, question) => {
     accumulator[question.category] = (accumulator[question.category] || 0) + 1;
     return accumulator;
   }, {});
 
   assert.deepEqual(counts, {
-    "Les pièges avec si": 40,
-    "La vie quotidienne": 40,
-    "L'école et les devoirs": 40,
-    "Les loisirs": 40,
-    "Les verbes irréguliers": 40
+    "Les pièges avec si": 60,
+    "La vie quotidienne": 60,
+    "L'école et les devoirs": 60,
+    "Les loisirs": 60,
+    "Les verbes irréguliers": 60
   });
 });
